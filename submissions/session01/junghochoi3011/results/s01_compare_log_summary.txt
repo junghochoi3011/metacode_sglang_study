@@ -1,0 +1,14 @@
+log                 server_s01_compare.log
+prefill_batches                     49
+decode_log_lines                     9
+sum_new_token                    71303
+sum_cached_token                     0
+cache_hit_rate                   0.000
+new_seq_mean                     2.898
+new_seq_max                          8
+queue_req_max                       14
+running_req_max                     32
+token_usage_max                  0.150
+gen_throughput_max            1510.630
+retract_events                       0
+retracted_reqs                       0
