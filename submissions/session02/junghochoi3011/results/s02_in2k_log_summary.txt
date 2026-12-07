@@ -1,0 +1,14 @@
+log                    server_in2k.log
+prefill_batches                    553
+decode_log_lines                   366
+sum_new_token                  2082756
+sum_cached_token                 10825
+cache_hit_rate                   0.005
+new_seq_mean                     2.600
+new_seq_max                          4
+queue_req_max                      115
+running_req_max                     50
+token_usage_max                  1.000
+gen_throughput_max            2633.050
+retract_events                       0
+retracted_reqs                       0

@@ -1,0 +1,14 @@
+log                 server_s02_base.log
+prefill_batches                    220
+decode_log_lines                   309
+sum_new_token                   517547
+sum_cached_token                  4874
+cache_hit_rate                   0.009
+new_seq_mean                     4.859
+new_seq_max                         10
+queue_req_max                       85
+running_req_max                    128
+token_usage_max                  0.830
+gen_throughput_max            6732.190
+retract_events                       0
+retracted_reqs                       0
