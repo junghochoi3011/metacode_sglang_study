@@ -1,0 +1,2 @@
+date,gpu,cloud,start,end,usd_per_hour,cost_usd,session,what
+2026-12-07,RTX 4090,secure,10:53 KST,11:38 KST,0.90,0.68,s02,setup + A1 + A2 + repeat x4 + open-loop
