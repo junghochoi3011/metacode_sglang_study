@@ -1,0 +1,1 @@
+tag=share1024  concurrency=16  req_per_s=12.04  output_tok_per_s=1541.35  ttft_ms_p50=260.56  ttft_ms_p95=425.34  itl_ms_p50=7.08  itl_ms_p95=7.99  e2e_ms_p50=1313.88  cache_hit_rate=0.48

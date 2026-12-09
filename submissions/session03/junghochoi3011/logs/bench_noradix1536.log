@@ -1,0 +1,1 @@
+tag=noradix1536  concurrency=16  req_per_s=8.39  output_tok_per_s=1074.15  ttft_ms_p50=447.30  ttft_ms_p95=720.43  itl_ms_p50=8.95  itl_ms_p95=10.02  e2e_ms_p50=1900.63  cache_hit_rate=0.00

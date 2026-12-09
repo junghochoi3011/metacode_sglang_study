@@ -1,0 +1,10 @@
+# 수업 실습 2 (2026-12-07, page_size 1 기본 설정) prefix_basics.py 2번째 실행의 터미널 출력을 옮겨 적은 것
+# 서버 로그: lab_server_baseline_1207.log
+flush 완료 — tree가 비었습니다
+
+1) P + Q1  (처음)                    prompt= 1050  cached=    0  TTFT=   39.4 ms   예상: 0 — 빈 tree
+2) P + Q2                          prompt= 1050  cached= 1000  TTFT=   19.4 ms   예상: ≈1000 — P까지 공유, Q에서 갈라짐(split)
+3) P + Q1  (완전히 같은 요청)             prompt= 1050  cached= 1049  TTFT=   29.1 ms   예상: 1049 — 마지막 1 token은 항상 다시 계산
+4) P 만                             prompt= 1000  cached=  999  TTFT=   25.5 ms   예상: 999 — 역시 마지막 1 token 제외
+5) OTHER                           prompt= 1050  cached=    0  TTFT=   35.6 ms   예상: 0 — 공유 prefix 없음
+6) P + Q1 + (1번의 출력 16개) + Q2      prompt= 1116  cached= 1065  TTFT=   19.2 ms   예상: ≈1065 — 출력 token의 KV도 tree에 남아 있음
