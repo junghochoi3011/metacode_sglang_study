@@ -1,0 +1,1 @@
+tag=share1536  concurrency=16  req_per_s=15.30  output_tok_per_s=1958.88  ttft_ms_p50=186.68  ttft_ms_p95=284.82  itl_ms_p50=6.15  itl_ms_p95=7.00  e2e_ms_p50=1030.91  cache_hit_rate=0.71

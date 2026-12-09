@@ -1,0 +1,3 @@
+date,gpu,cloud,start,end,usd_per_hour,cost_usd,session,what
+2026-12-08,RTX 4090,secure,13:04 KST,13:22 KST,0.90,0.27,s03,setup + Part B (share 0/50/75%) + noradix 75%
+2026-12-08,RTX 4090,secure,13:24 KST,13:32 KST,0.90,0.12,s03,setup + Part C1 (page_size 16)
