@@ -1,0 +1,3 @@
+tag,run_id,aggressor_in,victim_in,victim_out,aggressor_at,victim_itl_ms_p50,victim_itl_ms_p99,victim_itl_ms_max,victim_worst_gap_ms_mean,victim_worst_gap_ms_max,victim_e2e_s_mean,aggressor_ttft_ms_mean
+chunk1024,1,8000,256,768,2.0,15.5151,34.4971,707.1058,706.4668,707.1058,13.5585,773.3007
+chunk1024mx,1,8000,256,768,2.0,8.8621,54.139,106.3207,100.987,106.3207,7.9938,653.2598

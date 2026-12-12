@@ -1,0 +1,5 @@
+tag,run_id,aggressor_in,victim_in,victim_out,aggressor_at,victim_itl_ms_p50,victim_itl_ms_p99,victim_itl_ms_max,victim_worst_gap_ms_mean,victim_worst_gap_ms_max,victim_e2e_s_mean,aggressor_ttft_ms_mean
+chunk1024,r2,8000,256,768,2.0,15.8797,44.7272,721.3011,716.374,721.3011,13.8972,836.6371
+chunk1024,r3,8000,256,768,2.0,15.3847,36.4824,713.6758,712.1201,713.6758,13.3272,827.5003
+chunk1024mx,r2,8000,256,768,2.0,9.999,63.3408,100.4752,99.634,100.4752,8.9225,696.1124
+chunk1024mx,r3,8000,256,768,2.0,11.1974,51.9577,116.208,114.1699,116.208,9.7793,719.3794

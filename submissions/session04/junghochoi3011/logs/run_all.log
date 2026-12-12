@@ -1,0 +1,124 @@
+START 2026-12-12 15:46:55 KST
+===== aggressor_in=16000 tag=chunk1024
+launch: model=Qwen/Qwen3-1.7B tag=chunk1024 extra='--chunked-prefill-size 1024'
+log   : /home/aims25/sglang_s04/logs/server_chunk1024.log
+---- 시작 설정 요약 (로그에서 발췌) ----
+[2026-12-12 15:47:59] Load weight end. elapsed=3.32 s, type=Qwen3ForCausalLM, avail mem=19.42 GB, mem usage=3.28 GB.
+[2026-12-12 15:48:05] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 146303, K size: 7.81 GB, V size: 7.81 GB
+[2026-12-12 15:48:30] Capture target prefill CUDA graph end. elapsed=24.79 s, mem usage=0.21 GB, avail mem=2.16 GB.
+[2026-12-12 15:48:37] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32, 40, 48], elapsed=7.28 s, mem usage=0.14 GB, avail mem=2.02 GB.
+[2026-12-12 15:48:37] max_total_num_tokens=146303, chunked_prefill_size=1024, max_prefill_tokens=16384, max_running_requests=2048, context_len=40960, available_gpu_mem=2.02 GB
+----------------------------------------
+로그 실시간 보기: tail -f /home/aims25/sglang_s04/logs/server_chunk1024.log | grep -E 'Prefill|Decode|Retract'
+--- run 1
+긴 요청 도착 2.00s: 스트리밍 중 16/16
+victim_itl_ms_p99            28.3
+victim_worst_gap_ms_mean     1464.7
+victim_worst_gap_ms_max      1465.2
+aggressor_ttft_ms_mean       1522.4
+--- run r2
+긴 요청 도착 2.01s: 스트리밍 중 16/16
+victim_itl_ms_p99            32.4
+victim_worst_gap_ms_mean     1632.7
+victim_worst_gap_ms_max      1633.5
+aggressor_ttft_ms_mean       1732.0
+--- run r3
+긴 요청 도착 2.01s: 스트리밍 중 16/16
+victim_itl_ms_p99            31.3
+victim_worst_gap_ms_mean     1546.6
+victim_worst_gap_ms_max      1547.1
+aggressor_ttft_ms_mean       1616.0
+===== aggressor_in=16000 tag=chunk1024mx
+launch: model=Qwen/Qwen3-1.7B tag=chunk1024mx extra='--chunked-prefill-size 1024 --enable-mixed-chunk'
+log   : /home/aims25/sglang_s04/logs/server_chunk1024mx.log
+---- 시작 설정 요약 (로그에서 발췌) ----
+[2026-12-12 15:50:35] Load weight end. elapsed=3.63 s, type=Qwen3ForCausalLM, avail mem=19.42 GB, mem usage=3.28 GB.
+[2026-12-12 15:50:42] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 146303, K size: 7.81 GB, V size: 7.81 GB
+[2026-12-12 15:51:14] Capture target prefill CUDA graph end. elapsed=31.54 s, mem usage=0.20 GB, avail mem=2.21 GB.
+[2026-12-12 15:51:21] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32, 40, 48], elapsed=7.57 s, mem usage=0.17 GB, avail mem=2.03 GB.
+[2026-12-12 15:51:21] max_total_num_tokens=146303, chunked_prefill_size=1024, max_prefill_tokens=16384, max_running_requests=2048, context_len=40960, available_gpu_mem=2.03 GB
+----------------------------------------
+로그 실시간 보기: tail -f /home/aims25/sglang_s04/logs/server_chunk1024mx.log | grep -E 'Prefill|Decode|Retract'
+--- run 1
+긴 요청 도착 2.01s: 스트리밍 중 16/16
+victim_itl_ms_p99            107.6
+victim_worst_gap_ms_mean     132.3
+victim_worst_gap_ms_max      134.3
+aggressor_ttft_ms_mean       1797.8
+--- run r2
+긴 요청 도착 2.01s: 스트리밍 중 16/16
+victim_itl_ms_p99            90.7
+victim_worst_gap_ms_mean     156.3
+victim_worst_gap_ms_max      158.1
+aggressor_ttft_ms_mean       1736.3
+--- run r3
+긴 요청 도착 2.01s: 스트리밍 중 16/16
+victim_itl_ms_p99            103.4
+victim_worst_gap_ms_mean     142.9
+victim_worst_gap_ms_max      143.4
+aggressor_ttft_ms_mean       1628.5
+===== aggressor_in=8000 tag=chunk1024
+launch: model=Qwen/Qwen3-1.7B tag=chunk1024 extra='--chunked-prefill-size 1024'
+log   : /home/aims25/sglang_s04/logs/server_chunk1024.log
+---- 시작 설정 요약 (로그에서 발췌) ----
+[2026-12-12 15:53:21] Load weight end. elapsed=3.69 s, type=Qwen3ForCausalLM, avail mem=19.42 GB, mem usage=3.28 GB.
+[2026-12-12 15:53:27] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 146303, K size: 7.81 GB, V size: 7.81 GB
+[2026-12-12 15:53:53] Capture target prefill CUDA graph end. elapsed=25.29 s, mem usage=0.12 GB, avail mem=2.20 GB.
+[2026-12-12 15:54:01] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32, 40, 48], elapsed=7.59 s, mem usage=0.16 GB, avail mem=2.02 GB.
+[2026-12-12 15:54:01] max_total_num_tokens=146303, chunked_prefill_size=1024, max_prefill_tokens=16384, max_running_requests=2048, context_len=40960, available_gpu_mem=2.02 GB
+----------------------------------------
+로그 실시간 보기: tail -f /home/aims25/sglang_s04/logs/server_chunk1024.log | grep -E 'Prefill|Decode|Retract'
+--- run 1
+긴 요청 도착 2.00s: 스트리밍 중 16/16
+victim_itl_ms_p99            34.5
+victim_worst_gap_ms_mean     706.5
+victim_worst_gap_ms_max      707.1
+aggressor_ttft_ms_mean       773.3
+--- run r2
+긴 요청 도착 2.00s: 스트리밍 중 16/16
+victim_itl_ms_p99            44.7
+victim_worst_gap_ms_mean     716.4
+victim_worst_gap_ms_max      721.3
+aggressor_ttft_ms_mean       836.6
+--- run r3
+긴 요청 도착 2.00s: 스트리밍 중 16/16
+victim_itl_ms_p99            36.5
+victim_worst_gap_ms_mean     712.1
+victim_worst_gap_ms_max      713.7
+aggressor_ttft_ms_mean       827.5
+===== aggressor_in=8000 tag=chunk1024mx
+launch: model=Qwen/Qwen3-1.7B tag=chunk1024mx extra='--chunked-prefill-size 1024 --enable-mixed-chunk'
+log   : /home/aims25/sglang_s04/logs/server_chunk1024mx.log
+---- 시작 설정 요약 (로그에서 발췌) ----
+[2026-12-12 15:56:09] Load weight end. elapsed=3.56 s, type=Qwen3ForCausalLM, avail mem=19.42 GB, mem usage=3.28 GB.
+[2026-12-12 15:56:15] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 146303, K size: 7.81 GB, V size: 7.81 GB
+[2026-12-12 15:56:32] Capture target prefill CUDA graph end. elapsed=16.34 s, mem usage=0.18 GB, avail mem=2.21 GB.
+[2026-12-12 15:56:36] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32, 40, 48], elapsed=4.02 s, mem usage=0.14 GB, avail mem=2.07 GB.
+[2026-12-12 15:56:36] max_total_num_tokens=146303, chunked_prefill_size=1024, max_prefill_tokens=16384, max_running_requests=2048, context_len=40960, available_gpu_mem=2.07 GB
+----------------------------------------
+로그 실시간 보기: tail -f /home/aims25/sglang_s04/logs/server_chunk1024mx.log | grep -E 'Prefill|Decode|Retract'
+--- run 1
+긴 요청 도착 2.00s: 스트리밍 중 16/16
+victim_itl_ms_p99            54.1
+victim_worst_gap_ms_mean     101.0
+victim_worst_gap_ms_max      106.3
+aggressor_ttft_ms_mean       653.3
+--- run r2
+긴 요청 도착 2.00s: 스트리밍 중 16/16
+victim_itl_ms_p99            63.3
+victim_worst_gap_ms_mean     99.6
+victim_worst_gap_ms_max      100.5
+aggressor_ttft_ms_mean       696.1
+--- run r3
+긴 요청 도착 2.00s: 스트리밍 중 16/16
+victim_itl_ms_p99            52.0
+victim_worst_gap_ms_mean     114.2
+victim_worst_gap_ms_max      116.2
+aggressor_ttft_ms_mean       719.4
+===== analyze
+aggressor_in=8000: worst-gap SLO를 만족하는 설정이 없습니다.
+aggressor_in=16000: worst-gap SLO를 만족하는 설정이 없습니다.
+saved results/s04_homework/s04_slo.csv
+saved figures/s04_slo.png
+saved figures/s04_itl_timeline.png
+END 2026-12-12 15:57:17 KST
