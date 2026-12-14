@@ -1,0 +1,2 @@
+date,gpu,cloud,start,end,usd_per_hour,cost_usd,session,what
+2026-12-12,RTX 3090,local (WSL2),15:20 KST,15:57 KST,0,0,s04,setup + flashinfer JIT fix + try1 (aggressor_at 0.5) + Part B (8K/16K x chunk1024/chunk1024mx x 3 runs)
