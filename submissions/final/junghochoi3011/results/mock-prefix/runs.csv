@@ -1,0 +1,2 @@
+config,profile,seed,workload_sha256,expected_requests,completed,output_tok_per_s,wall_s,ttft_ms_p95,cache_hit_rate,uncached_input_tokens,output_mismatch_count,output_comparisons,output_match_percent
+baseline,pilot,11,936b95d4787ce514dbd85f909cf9867bdb3c3ae1c8d364943884531aea034c73,8,8,399.30022627005957,0.240420600050129,25.635920019703917,0.5,768,0,8,100.0

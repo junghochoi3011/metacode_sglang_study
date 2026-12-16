@@ -1,0 +1,14 @@
+log                 baseline-stress-s11.log
+prefill_batches                     52
+decode_log_lines                    14
+sum_new_token                   196608
+sum_cached_token                     0
+cache_hit_rate                   0.000
+new_seq_mean                     1.846
+new_seq_max                          2
+queue_req_max                       26
+running_req_max                     11
+token_usage_max                  0.940
+gen_throughput_max            1452.490
+retract_events                       0
+retracted_reqs                       0

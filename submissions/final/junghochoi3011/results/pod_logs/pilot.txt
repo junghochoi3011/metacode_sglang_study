@@ -1,0 +1,16 @@
+launch: model=Qwen/Qwen3-1.7B tag=project extra='--revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --max-total-tokens 24576 --cuda-graph-max-bs-decode 32 --schedule-policy fcfs --radix-eviction-policy lru'
+log   : /workspace/metacode_sglang_study/results/final/prefix-pilot/logs/01_baseline/server_project.log
+waiting for server................................................................................................ ready (97x2s)
+---- 시작 설정 요약 (로그에서 발췌) ----
+[2026-12-15 06:51:28] Load weight end. elapsed=2.82 s, type=Qwen3ForCausalLM, avail mem=19.77 GB, mem usage=3.28 GB.
+[2026-12-15 06:51:30] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 24576, K size: 1.31 GB, V size: 1.31 GB
+[2026-12-15 06:53:06] Capture target prefill CUDA graph end. elapsed=96.39 s, mem usage=0.53 GB, avail mem=15.67 GB.
+[2026-12-15 06:53:24] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32], elapsed=17.92 s, mem usage=0.11 GB, avail mem=15.56 GB.
+[2026-12-15 06:53:24] max_total_num_tokens=24576, chunked_prefill_size=4096, max_prefill_tokens=16384, max_running_requests=2048, context_len=40960, available_gpu_mem=15.56 GB
+----------------------------------------
+로그 실시간 보기: tail -f /workspace/metacode_sglang_study/results/final/prefix-pilot/logs/01_baseline/server_project.log | grep -E 'Prefill|Decode|Retract'
+== prefix / baseline_pilot_s11 ==
+{"config": "baseline", "profile": "pilot", "seed": 11, "workload_sha256": "936b95d4787ce514dbd85f909cf9867bdb3c3ae1c8d364943884531aea034c73", "expected_requests": 8, "completed": 8, "output_tok_per_s": 9.373670410766897, "wall_s": 10.241452471993398, "ttft_ms_p95": 9939.15835244552, "cache_hit_rate": 0.3333333333333333, "uncached_input_tokens": 1024, "log": "logs/01_baseline/server_project.log", "log_start_byte": 38417, "log_end_byte": 39918}
+서버 종료 확인. GPU 메모리:
+1 MiB, 24564 MiB
+1개 유효 run → /workspace/metacode_sglang_study/results/final/prefix-pilot/runs.csv

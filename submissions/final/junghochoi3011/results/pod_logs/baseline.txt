@@ -1,0 +1,18 @@
+launch: model=Qwen/Qwen3-1.7B tag=project extra='--revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --max-total-tokens 24576 --cuda-graph-max-bs-decode 32 --schedule-policy fcfs --radix-eviction-policy lru'
+log   : /workspace/metacode_sglang_study/results/final/prefix-baseline/logs/01_baseline/server_project.log
+waiting for server............................... ready (32x2s)
+---- 시작 설정 요약 (로그에서 발췌) ----
+[2026-12-15 06:56:29] Load weight end. elapsed=2.64 s, type=Qwen3ForCausalLM, avail mem=19.77 GB, mem usage=3.28 GB.
+[2026-12-15 06:56:31] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 24576, K size: 1.31 GB, V size: 1.31 GB
+[2026-12-15 06:56:40] Capture target prefill CUDA graph end. elapsed=9.44 s, mem usage=0.53 GB, avail mem=15.67 GB.
+[2026-12-15 06:56:42] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32], elapsed=1.87 s, mem usage=0.11 GB, avail mem=15.56 GB.
+[2026-12-15 06:56:42] max_total_num_tokens=24576, chunked_prefill_size=4096, max_prefill_tokens=16384, max_running_requests=2048, context_len=40960, available_gpu_mem=15.56 GB
+----------------------------------------
+로그 실시간 보기: tail -f /workspace/metacode_sglang_study/results/final/prefix-baseline/logs/01_baseline/server_project.log | grep -E 'Prefill|Decode|Retract'
+== prefix / baseline_standard_s11 ==
+{"config": "baseline", "profile": "standard", "seed": 11, "workload_sha256": "4003230b9ee5b05dddadf506c062943e41f482970d87d3be8ded6af57d1a233d", "expected_requests": 96, "completed": 96, "output_tok_per_s": 1486.6107240168806, "wall_s": 4.132890944980318, "ttft_ms_p95": 1330.7460877622361, "cache_hit_rate": 0.671875, "uncached_input_tokens": 64512, "log": "logs/01_baseline/server_project.log", "log_start_byte": 37789, "log_end_byte": 51402}
+== prefix / baseline_stress_s11 ==
+{"config": "baseline", "profile": "stress", "seed": 11, "workload_sha256": "4230bfcdb185f5f20c6c05927771bfbdd44ce340daf599ec596ebf74c2d45f68", "expected_requests": 96, "completed": 96, "output_tok_per_s": 712.2265535163689, "wall_s": 8.626468600006774, "ttft_ms_p95": 2385.8039660044597, "cache_hit_rate": 0.0, "uncached_input_tokens": 196608, "log": "logs/01_baseline/server_project.log", "log_start_byte": 51996, "log_end_byte": 73343}
+서버 종료 확인. GPU 메모리:
+1 MiB, 24564 MiB
+2개 유효 run → /workspace/metacode_sglang_study/results/final/prefix-baseline/runs.csv

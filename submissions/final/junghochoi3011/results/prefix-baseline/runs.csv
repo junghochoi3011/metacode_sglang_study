@@ -1,0 +1,3 @@
+config,profile,seed,workload_sha256,expected_requests,completed,output_tok_per_s,wall_s,ttft_ms_p95,cache_hit_rate,uncached_input_tokens,log,log_start_byte,log_end_byte,output_mismatch_count,output_comparisons,output_match_percent
+baseline,standard,11,4003230b9ee5b05dddadf506c062943e41f482970d87d3be8ded6af57d1a233d,96,96,1486.6107240168806,4.132890944980318,1330.7460877622361,0.671875,64512,logs/01_baseline/server_project.log,37789,51402,0,96,100.0
+baseline,stress,11,4230bfcdb185f5f20c6c05927771bfbdd44ce340daf599ec596ebf74c2d45f68,96,96,712.2265535163689,8.626468600006774,2385.8039660044597,0.0,196608,logs/01_baseline/server_project.log,51996,73343,0,96,100.0

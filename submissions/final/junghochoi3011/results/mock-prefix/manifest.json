@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-15T05:03:21.844352+00:00",
+  "mode": "mock",
+  "track": "prefix",
+  "profiles": [
+    "pilot"
+  ],
+  "seeds": [
+    11
+  ],
+  "config_names": [
+    "baseline"
+  ],
+  "settings": {
+    "baseline": [
+      "--revision",
+      "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "--max-total-tokens",
+      "24576",
+      "--cuda-graph-max-bs-decode",
+      "32",
+      "--schedule-policy",
+      "fcfs",
+      "--radix-eviction-policy",
+      "lru"
+    ]
+  },
+  "order": "grouped",
+  "python": "3.13.5",
+  "command": [
+    "run.py",
+    "prefix",
+    "--profiles",
+    "pilot",
+    "--mock-url",
+    "http://127.0.0.1:30000",
+    "--out",
+    "results/final/mock-prefix"
+  ],
+  "commit": "7cc5f20d89b54e9089b07cc2ba616478c337bd24"
+}
