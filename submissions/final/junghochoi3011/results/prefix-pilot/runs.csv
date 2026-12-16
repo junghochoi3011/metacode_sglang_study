@@ -1,0 +1,2 @@
+config,profile,seed,workload_sha256,expected_requests,completed,output_tok_per_s,wall_s,ttft_ms_p95,cache_hit_rate,uncached_input_tokens,log,log_start_byte,log_end_byte,output_mismatch_count,output_comparisons,output_match_percent
+baseline,pilot,11,936b95d4787ce514dbd85f909cf9867bdb3c3ae1c8d364943884531aea034c73,8,8,9.373670410766897,10.241452471993398,9939.15835244552,0.3333333333333333,1024,logs/01_baseline/server_project.log,38417,39918,0,8,100.0

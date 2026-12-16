@@ -1,0 +1,2 @@
+standard  baseline        pass       ttft_ms_p95=1330.746 Δ=+0.000 95% CI — output_mismatch_count=0/96 output_match_percent=100.000
+stress    baseline        pass       ttft_ms_p95=2385.804 Δ=+0.000 95% CI — output_mismatch_count=0/96 output_match_percent=100.000

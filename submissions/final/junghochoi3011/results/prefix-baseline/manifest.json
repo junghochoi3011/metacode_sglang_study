@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-15T06:55:42.733308+00:00",
+  "mode": "gpu",
+  "track": "prefix",
+  "profiles": [
+    "standard",
+    "stress"
+  ],
+  "seeds": [
+    11
+  ],
+  "config_names": [
+    "baseline"
+  ],
+  "settings": {
+    "baseline": [
+      "--revision",
+      "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "--max-total-tokens",
+      "24576",
+      "--cuda-graph-max-bs-decode",
+      "32",
+      "--schedule-policy",
+      "fcfs",
+      "--radix-eviction-policy",
+      "lru"
+    ]
+  },
+  "order": "grouped",
+  "python": "3.12.3",
+  "command": [
+    "run.py",
+    "prefix",
+    "--configs",
+    "baseline",
+    "--profiles",
+    "standard,stress",
+    "--seeds",
+    "11",
+    "--out",
+    "results/final/prefix-baseline"
+  ],
+  "commit": "7cc5f20d89b54e9089b07cc2ba616478c337bd24",
+  "gpu": [
+    "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+  ],
+  "model": "Qwen/Qwen3-1.7B",
+  "model_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "cuda_visible_devices": null,
+  "sglang": "0.5.23",
+  "torch": "2.14.1"
+}

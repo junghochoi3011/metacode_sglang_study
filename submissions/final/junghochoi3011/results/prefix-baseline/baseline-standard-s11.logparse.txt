@@ -1,0 +1,14 @@
+log                 baseline-standard-s11.log
+prefill_batches                     21
+decode_log_lines                     7
+sum_new_token                    64512
+sum_cached_token                132096
+cache_hit_rate                   0.672
+new_seq_mean                     4.667
+new_seq_max                          8
+queue_req_max                       25
+running_req_max                     21
+token_usage_max                  0.990
+gen_throughput_max            2720.320
+retract_events                       0
+retracted_reqs                       0
