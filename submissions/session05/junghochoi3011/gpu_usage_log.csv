@@ -1,0 +1,2 @@
+date,gpu,cloud,start,end,usd_per_hour,cost_usd,session,what
+2026-12-21,RTX 4090,,11:39 KST,11:55 KST,0.90,0.24,s05,setup + one_batch CUDA graph ON/OFF x 2 repeats (start = first command; end = terminate; usd_per_hour is an estimate from the S02 pod price and cost is a lower bound - check RunPod billing)

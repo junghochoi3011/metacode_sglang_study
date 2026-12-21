@@ -1,0 +1,4 @@
+logs/onebatch_base.log:[2026-12-21 02:42:53 TP0] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], elapsed=12.01 s, mem usage=0.30 GB, avail mem=5.20 GB.
+logs/onebatch_base_2k.log:[2026-12-21 02:44:06 TP0] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16], elapsed=1.23 s, mem usage=0.08 GB, avail mem=5.27 GB.
+logs/onebatch_base_2k_r2.log:[2026-12-21 02:45:39 TP0] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16], elapsed=1.62 s, mem usage=0.08 GB, avail mem=5.27 GB.
+logs/onebatch_base_r2.log:[2026-12-21 02:46:43 TP0] Capture target decode CUDA graph end. bs=[1, 2, 4, 8, 12, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128], elapsed=2.05 s, mem usage=0.30 GB, avail mem=5.20 GB.
