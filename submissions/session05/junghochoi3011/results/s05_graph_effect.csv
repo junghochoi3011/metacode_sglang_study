@@ -1,0 +1,13 @@
+input_len,output_len,batch_size,repeat,on_run,off_run,on_median_decode_latency_ms,off_median_decode_latency_ms,effect_off_over_on
+512,64,1,r1,base,nograph,4.857,15.485,3.1882
+512,64,16,r1,base,nograph,6.464,16.492,2.5514
+512,64,64,r1,base,nograph,10.035,16.894,1.6835
+512,64,128,r1,base,nograph,14.736,16.934,1.1492
+2048,64,1,r1,base_2k,nograph_2k,4.999,15.312,3.0630
+2048,64,16,r1,base_2k,nograph_2k,9.468,16.585,1.7517
+2048,64,1,r2,base_2k_r2,nograph_2k_r2,5.005,15.265,3.0500
+2048,64,16,r2,base_2k_r2,nograph_2k_r2,9.448,16.205,1.7152
+512,64,1,r2,base_r2,nograph_r2,4.883,15.803,3.2363
+512,64,16,r2,base_r2,nograph_r2,6.436,16.647,2.5865
+512,64,64,r2,base_r2,nograph_r2,10.027,17.355,1.7308
+512,64,128,r2,base_r2,nograph_r2,14.744,16.826,1.1412

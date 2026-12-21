@@ -1,0 +1,3 @@
+CPU(s):                                  128
+Model name:                              AMD EPYC 75F3 32-Core Processor
+CPU(s) scaling MHz:                      46%
